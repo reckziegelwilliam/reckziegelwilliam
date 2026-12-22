@@ -2,9 +2,9 @@
 
 I'm a product engineer in Los Angeles. I came to software through copywriting. At [Charter Space](https://www.liamrex.io/work/charter-space), I built software for spacecraft planning and risk analysis. At [TOUT](https://www.liamrex.io/work/tout-technologies), I rebuilt a React Native app that crashed during everyday use.
 
-I also make maps. Can you tell which route across the Sierra Nevada crests first just by listening?
+I built [ArtistOS](https://www.liamrex.io/work/artistos) for working artists. I also make games and maps. Can you tell which route across the Sierra Nevada crests first just by listening?
 
-[Portfolio](https://www.liamrex.io/) · [Discuss a role](https://www.liamrex.io/contact?type=hire) · [Hire me for a project](https://www.liamrex.io/contact?type=studio)
+[Portfolio](https://www.liamrex.io/) · [All products and projects](https://www.liamrex.io/lab) · [Discuss a role](https://www.liamrex.io/contact?type=hire) · [Hire me for a project](https://www.liamrex.io/contact?type=studio)
 
 [Charter Space](#charter-space) · [Open source](#open-source) · [Engineering and studio](#engineering-work) · [Climate and community](#climate-and-community) · [Products](#products) · [Games and sketches](#games-and-sketches) · [Writing](#writing)
 
@@ -106,7 +106,7 @@ I also built a conversational website builder in Next.js and TypeScript. I queue
 
 I'm building [TerraTrace](https://www.liamrex.io/work/terratrace) in Python, MapLibre and Three.js to explore what changed after the Dixie Fire. Drape a new aerial photo over an old lidar survey and the trees can look greener even though you haven't measured their height again. That's why I show the date of each layer in the 3D viewer.
 
-Paint a ridgeline in [Field of Light](https://www.liamrex.io/challenges#field-of-light) or cut a cross section through one in [Slice a Mountain](https://www.liamrex.io/challenges#slice-a-mountain). I also made [30 maps of the Dixie Fire](https://www.liamrex.io/challenges/30daymapchallenge). Here are four you can change yourself.
+Paint a ridgeline in [Field of Light](https://www.liamrex.io/challenges#field-of-light) or cut a cross section through one in [Slice a Mountain](https://www.liamrex.io/challenges#slice-a-mountain). I also made [30 maps of the Dixie Fire](https://www.liamrex.io/challenges/30daymapchallenge). You can [draw the contours by hand](https://www.liamrex.io/challenges/dixie-in-lines.pdf) or change these four maps yourself.
 
 - [Room for water](https://www.liamrex.io/challenges/30daymapchallenge/room-for-water) · Widen a strip along each creek from 50 to 200 metres and watch separate valleys join up.
 - [Where the grid ends](https://www.liamrex.io/challenges/30daymapchallenge/where-the-grid-ends) · Follow the streets of Westwood into the tracks beyond town.
@@ -119,16 +119,35 @@ Paint a ridgeline in [Field of Light](https://www.liamrex.io/challenges#field-of
 
 Start with the [bench sensor](https://github.com/lumenaut-llc/oesis-hardware), check the [schemas and examples](https://github.com/lumenaut-llc/oesis-contracts), then run `make oesis-demo` in the [Python runtime](https://github.com/lumenaut-llc/oesis_runtime). The demo uses sample data and works without hardware.
 
+For [OESIS Garden](https://www.liamrex.io/lab#oesis-garden), I worked on a pilot design that pairs a sensor in an exposed bed with one in a sheltered bed. I wrote checks for the incoming readings and a weekly report a gardener could read.
+
 ### Community projects
 
-- [Wefrigerator](https://wefrigerator.com/) lets neighbors check a community fridge before making the trip, post a photo or request supplies. Here's the [map and volunteer routing code](https://github.com/reckziegelwilliam/wefrigerator). I also wrote [Raspberry Pi Pico firmware](https://github.com/reckziegelwilliam/community-fridge-temp-door-sensor-firmware) in C to read a temperature sensor and a door switch on a separate probe.
-- [WildReady](https://www.liamrex.io/work/wildready) is a project I'm building to help California households keep photos and receipts with their wildfire preparation tasks. [Recovery Navigator](https://recovery-navigator-brown.vercel.app/) is a prototype for finding the next official contact after a fire.
+- [Wefrigerator](https://wefrigerator.com/) lets neighbors check a community fridge before making the trip, post a photo or request supplies. Here's the [map and volunteer routing code](https://github.com/reckziegelwilliam/wefrigerator). I also wrote [fridge sensor firmware](https://github.com/reckziegelwilliam/community-fridge-temp-door-sensor-firmware) in C for a Raspberry Pi Pico. The probe reads a temperature sensor and a door switch.
+- [Farm-Fi](https://www.liamrex.io/lab#farm-fi) matches a farm profile to funding programs and helps organize application material. I tackled a related question in [SeedMoney](https://www.liamrex.io/lab#seedmoney). Once someone finds a grant, how do they keep track of everything it asks for?
+- [Community Climate Results](https://www.liamrex.io/work/liam-log#climate-evidence) grew from [liam.log](https://www.liamrex.io/work/liam-log), my graph of notes and sources. I adapted it to trace a reported outcome back to a local climate project and see which other studies support the finding.
+
+### Before and after a wildfire
+
+**[WildReady](https://www.liamrex.io/work/wildready)** starts with the property. I built a way to keep the photo and receipt for each preparation task with the work itself. [Anticipate](https://www.liamrex.io/lab#anticipate) is a separate prototype that uses sample conditions to explain what changed around a home.
+
+**[Recovery Navigator](https://recovery-navigator-brown.vercel.app/)** is a prototype for finding the next official contact after a California fire. I’m building [ResponseDesk](https://www.liamrex.io/lab#responsedesk) for the moment a letter arrives from FEMA or an insurer. It breaks down the request and helps the recipient assemble a response they can send themselves. Earlier work included [FireReady LA](https://www.liamrex.io/lab#fireready) for local resources and [Emberline](https://www.liamrex.io/lab#emberline) for household plans and checklists.
 
 ## Products
 
-[ArtistOS](https://www.liamrex.io/work/artistos) puts overdue invoices next to the people an artist needs to follow up with. I built the web and desktop apps with Next.js, PostgreSQL and Tauri. [Visit ArtistOS](https://getartistos.com/) · [Desktop installers](https://github.com/reckziegelwilliam/artistos-releases)
+**[ArtistOS](https://www.liamrex.io/work/artistos)** · An artist gets a message saying a client sent payment. Should the invoice disappear from the overdue list? I kept reported, partial and confirmed payments separate. The Today view links each follow-up to the job, the invoice and the person who booked it. I built the web and desktop apps with Next.js, PostgreSQL and Tauri. [Visit ArtistOS](https://getartistos.com/) · [Desktop installers](https://github.com/reckziegelwilliam/artistos-releases)
 
-I'm also building [Longsignal](https://www.liamrex.io/work/longsignal) so software founders can revisit a decision alongside the evidence they had at the time. [liam.log](https://www.liamrex.io/work/liam-log) is where I experiment with tracing an idea back through my notes to its sources.
+**[Longsignal](https://www.liamrex.io/work/longsignal)** · I’m building a way for independent founders to revisit a decision with the evidence they had at the time. A pricing page only tells you what’s there now. I keep dated captures so a founder can check both sides of a change. [Early access](https://longsignal.app/waitlist)
+
+**[Dead vs. Alive Internet](https://dead-vs-alive.reckziegel-william.workers.dev/)** · Watch Wikipedia edits and a sample of GitHub activity arrive. I built the live view with Astro, Svelte and Cloudflare Workers. When a feed goes quiet, so does the animation. [How I distinguish people, bots and coding agents](https://dead-vs-alive.reckziegel-william.workers.dev/method)
+
+**[eOR](https://www.liamrex.io/lab#project-pulse)** · When I pick up a project after a few weeks, I want to see where I stopped. I built a SwiftUI app for my Mac that puts the next task, my notes and the follow-up date in one Today view. I used to call it Project Pulse.
+
+### Tools for artists and creators
+
+- [Signalboard](https://www.liamrex.io/lab#signalboard) is a playlist outreach prototype. Tie a pitch to a release and see which curators already received it.
+- In [Ghostcrew](https://www.liamrex.io/lab#ghostcrew), I’ve worked on publishing calendars, media kits and portfolio sites. An earlier prototype, [Dash](https://www.liamrex.io/lab#dash), paired a creator feed with uploads and newsletters.
+- I built [dripE](https://drip-e.com/) to publish books a chapter at a time. Development is paused and you can still read the archive.
 
 ### More code to explore
 
@@ -137,9 +156,18 @@ I'm also building [Longsignal](https://www.liamrex.io/work/longsignal) so softwa
 - [CrossCourt](https://github.com/reckziegelwilliam/crosscourtapp) · A tournament management prototype. Follow one event through the Prisma schema and into the Next.js editor.
 - [Poit](https://github.com/reckziegelwilliam/poit) · I can publish a poem from Notes by sending a screenshot to the gallery with an iPhone Shortcut.
 - [Leslie's Gallery](https://github.com/reckziegelwilliam/3D_gallery) · I made a Three.js exhibition as a gift. [Walk through it](https://leslies-gallery.vercel.app/gallery) or [browse the paintings](https://leslies-gallery.vercel.app/fallback).
-- [My project constellation](https://liamrex.world/) · Pick a star to open a project or use the same links in a plain HTML list. [Graph and rendering code](https://github.com/reckziegelwilliam/lili-in-bio)
+- [Liam Rex in 3D](https://liamrex.world/) · Pick a star in my project constellation to open a project or use the same links in a plain HTML list. [Graph and rendering code](https://github.com/reckziegelwilliam/lili-in-bio)
 
-I use Project Pulse, a macOS app I built, to keep track of what to pick up next. My [lab](https://www.liamrex.io/lab) also has prototypes like Anticipate for household risk and whym for personal notes. Two earlier projects are on pause, Emberline for disaster preparedness and BuildLab for DIY guides.
+<details>
+<summary>Earlier projects, prototypes and paused work</summary>
+
+- [whym](https://www.liamrex.io/lab#whym) turned a prompt into a journal entry. [BuildLab](https://www.liamrex.io/lab#buildlab) connected 3D instructions to a reusable parts inventory. Both are paused.
+- [SlackTrack](https://www.liamrex.io/lab#slacktrack) paired employee check-ins with a manager’s review queue. [Collabsoft Harmony](https://www.liamrex.io/lab#collabsoft) gave clients and organizations different views of the same tools.
+- I built dashboards for [social activity in SocialPulse](https://www.liamrex.io/lab#socialpulse), [cinema listings in Theater Data Harmonizer](https://www.liamrex.io/lab#theater-data) and [pilot flight history](https://www.liamrex.io/lab#flight-dashboard).
+- In [Text to Voxel Forge](https://www.liamrex.io/lab#voxel-forge), I turned a written description into a 3D object. I also experimented with [animating a guitar model](https://www.liamrex.io/lab#guitar) in the browser.
+- My coursework included [browser games](https://www.liamrex.io/lab#early-games) like Boggle and Connect Four, and [web apps](https://www.liamrex.io/lab#early-web-apps) like Database DJ, Warbler and Jobly.
+
+</details>
 
 ## Games and sketches
 
@@ -147,9 +175,11 @@ I use Project Pulse, a macOS app I built, to keep track of what to pick up next.
 
 In [When Earth Was a Person](https://reckziegelwilliam.github.io/when-earth-was-a-person/), start in 1988 and step one year in either direction. TIME picked Gorbachev in 1987 and 1989. In between, it named Earth Planet of the Year. [Python and Canvas source](https://github.com/reckziegelwilliam/when-earth-was-a-person)
 
-[The Closed Eye](https://wreckziegel.itch.io/the-closed-eye) is a short horror game where you open the shutters one at a time to figure out what your neighbor is trying to tell you. It grew out of [Ashwake](https://www.liamrex.io/work/ashwake), a horror RPG I'm building in Unreal Engine.
+[The Closed Eye](https://wreckziegel.itch.io/the-closed-eye) is a short horror game where you open the shutters one at a time to figure out what your neighbor is trying to tell you. It grew out of [Ashwake](https://www.liamrex.io/work/ashwake). In the [Godot game](https://www.liamrex.io/work/ashwake#godot), keeping a creature in view makes you easier to find. In the [Unreal village](https://www.liamrex.io/work/ashwake#walkable-routes), I tested routes on foot and caught a path that went straight through a stone platform.
 
-[This Might Be Fun](https://www.thismightbefun.com/) has three daily word games. Connect clues in Allways, find one word that fits four sentences in Blankly or work out the hidden spelling rule in Rule. [How I designed the puzzles](https://www.liamrex.io/work/this-might-be-fun)
+[This Might Be Fun](https://www.thismightbefun.com/) has three daily word games. Connect clues in [Allways](https://www.thismightbefun.com/allways), find one word that fits four sentences in [Blankly](https://www.thismightbefun.com/blankly) or work out the hidden spelling rule in [Rule](https://www.thismightbefun.com/rule). [How I designed the puzzles](https://www.liamrex.io/work/this-might-be-fun)
+
+An earlier game, [Memeology](https://www.liamrex.io/lab#memeology), was my Flask capstone. You had to recognize a meme from a tiny crop. Every wrong guess showed you more of the picture.
 
 <a href="https://www.liamrex.io/challenges#against-the-current"><img src="https://www.liamrex.io/challenges/against-the-current.webp" width="49%" alt="Against the Current. Red sockeye swim upstream through floating leaves." /></a> <a href="https://www.liamrex.io/challenges#a-river-finds-a-way"><img src="https://www.liamrex.io/challenges/a-river-finds-a-way.webp" width="47%" alt="A River Finds a Way. Rain flows through an island maze toward the sea." /></a>
 
