@@ -1,16 +1,18 @@
-# Liam Reckziegel
+# Hi, I’m Liam Reckziegel
 
-I’m a product engineer in Los Angeles. I track down bugs in React apps and build interactive tools with TypeScript and Python.
+I’m a product engineer in Los Angeles. I led a team building test tools at [Charter Space](https://www.liamrex.io/work/charter-space). At [TOUT](https://www.liamrex.io/work/tout-technologies), I rebuilt a crashing React Native app. Three months in, 10 people were using the first stable alpha.
 
-**[When Earth Was a Person](https://reckziegelwilliam.github.io/when-earth-was-a-person/)** is a timeline I built from a century of TIME selections. Step from 1987 to 1989. The same initials appear on either side of a spinning planet. [See how I drew it](https://github.com/reckziegelwilliam/when-earth-was-a-person).
+[Portfolio](https://www.liamrex.io/) · [Hiring inquiries](https://www.liamrex.io/contact?type=hire) · [Project inquiries](https://www.liamrex.io/contact?type=studio)
 
-## Two changes other maintainers merged
+## Interactive projects
 
-- [Supabase JS #1908](https://github.com/supabase/supabase-js/pull/1908) · I fixed a bug that overwrote a custom token when an app rejoined a private Realtime channel. The fix shipped in [v2.87.1](https://github.com/supabase/supabase-js/releases/tag/v2.87.1).
-- [React Starter Kit #2140](https://github.com/kriasoft/react-starter-kit/pull/2140) · I used a cookie hint to route visitors to the homepage or dashboard. The app still checks the session.
+<a href="https://www.liamrex.io/challenges/hear-the-mountain"><img src="https://www.liamrex.io/challenges/hear-the-mountain.webp" width="49%" alt="Play two elevation profiles across a 3D map of the Sierra Nevada" /></a> <a href="https://reckziegelwilliam.github.io/when-earth-was-a-person/"><img src="https://www.liamrex.io/challenges/when-earth-was-a-person.webp" width="48%" alt="Explore the 1988 selection on a timeline illustrated with a blue globe and red orbit" /></a>
 
-## A bug in my own starter
+- **[Hear the Mountain](https://www.liamrex.io/challenges/hear-the-mountain)** · I turned elevation into pitch. Can you hear which of two Sierra Nevada crossings peaks first?
+- **[When Earth Was a Person](https://reckziegelwilliam.github.io/when-earth-was-a-person/)** · I drew 100 years of TIME’s annual picks in code. Start in 1988 and look at the years on either side. [Python and Canvas source](https://github.com/reckziegelwilliam/when-earth-was-a-person)
 
-I forced a save to fail in my [task demo](https://agent-ready-shadcn-starter.vercel.app/items). The new task disappeared without a word. The code called `toast()`, but I’d never mounted the component that displays it. [See the fix](https://github.com/reckziegelwilliam/agent-ready-shadcn-starter/pull/13).
+## Open source
 
-[Talk through a failing workflow](https://www.liamrex.io/contact?type=studio) · [Discuss an engineering role](https://www.liamrex.io/contact?type=hire) · [Portfolio](https://www.liamrex.io/)
+- **[Supabase JS #1908](https://github.com/supabase/supabase-js/pull/1908)** · A private chat worked once, then failed when you reopened it. I fixed the client so it keeps the app’s custom token when it rejoins. [My fix shipped in 2.87.1](https://github.com/supabase/supabase-js/releases/tag/v2.87.1).
+- **[React Starter Kit #2140](https://github.com/kriasoft/react-starter-kit/pull/2140)** · I used a cookie hint to route visitors to the homepage or dashboard. The app still verifies the session.
+- **[My shadcn starter](https://github.com/reckziegelwilliam/agent-ready-shadcn-starter)** · A failed save made a task vanish. The code called `toast()`, but I’d left out the component that displays it. [Watch the 20-second demo and get the Playwright test](https://www.liamrex.io/blog/testing-failed-saves-in-react).
