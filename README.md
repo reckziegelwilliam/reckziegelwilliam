@@ -6,7 +6,7 @@ I also make maps. Can you tell which route across the Sierra Nevada crests first
 
 [Portfolio](https://www.liamrex.io/) · [Discuss a role](https://www.liamrex.io/contact?type=hire) · [Hire me for a project](https://www.liamrex.io/contact?type=studio)
 
-[Charter Space](#charter-space) · [Open source](#open-source) · [Other roles](#engineering-work) · [Climate and community](#climate-and-community) · [Products](#products) · [Games and sketches](#games-and-sketches) · [Writing](#writing)
+[Charter Space](#charter-space) · [Open source](#open-source) · [Engineering and studio](#engineering-work) · [Climate and community](#climate-and-community) · [Products](#products) · [Games and sketches](#games-and-sketches) · [Writing](#writing)
 
 <a href="https://www.liamrex.io/challenges/hear-the-mountain"><img src="https://www.liamrex.io/challenges/hear-the-mountain.webp" width="49%" alt="Hear the Mountain. Two elevation profiles cross a blue relief map of the Sierra Nevada." /></a> <a href="https://www.liamrex.io/challenges/beneath-our-feet"><img src="https://www.liamrex.io/challenges/beneath-our-feet.webp" width="49%" alt="Beneath Our Feet. Gold flecks mark reported treasure finds across England, Wales and Northern Ireland." /></a>
 
@@ -60,11 +60,45 @@ go test ./internal/worker -v
 
 ## Engineering work
 
-- [TOUT Technologies](https://www.liamrex.io/work/tout-technologies) (2025) · I joined as a founding engineer and rebuilt a React Native app that crashed during ordinary navigation. I added invite-only signup with Django and set up Sentry for crash reports. Ten people joined a stable alpha within three months. [How I tracked down the crashes](https://www.liamrex.io/blog/rebuilding-failing-react-native-app)
-- [HELPAR](https://www.liamrex.io/work/helpar) (2024) · As head of engineering, I led the move to a Next.js monorepo. I built a system on AWS Lambda and DynamoDB that let each brand see what happened when someone tapped an NFC tag on its product. [Follow a tap through the backend](https://www.liamrex.io/blog/building-multi-tenant-nfc-platform)
-- [Have You Met](https://www.liamrex.io/work/have-you-met) (2023–24) · I led frontend development on the first React Native version of a dating app for iOS and Android. [How we prepared for user testing](https://www.liamrex.io/blog/building-react-native-mvp-six-months)
+### [TOUT Technologies](https://www.liamrex.io/work/tout-technologies)
 
-Through [Lumenaut Studio](https://www.liamrex.io/work/lumenaut) I build websites and apps for small teams. Sometimes a team asks for a new website when what they need is a way to publish a product page without calling an engineer.
+**Founding Full-Stack Engineer** · April to October 2025
+
+When I joined TOUT, moving between screens could crash the app. I rebuilt navigation and shared state in React Native, fixed memory leaks and reorganized the Django services on AWS. Ten people joined a stable alpha within three months.
+
+I built an invitation manager for the founders and used Twilio to check that someone could receive a code on their phone. I also designed a separate AI-assisted identity check, including its privacy requirements. I wired app events into notifications and analytics and added Sentry, Grafana and Prometheus so we could investigate a tester’s report.
+
+[Tracing a crash](https://www.liamrex.io/blog/rebuilding-failing-react-native-app) · [Invitations and phone codes](https://www.liamrex.io/blog/invite-only-onboarding-otp) · [Django services](https://www.liamrex.io/work/tout-technologies#django-services)
+
+### [HELPAR](https://www.liamrex.io/work/helpar)
+
+**Head of Engineering** · June to October 2024
+
+What happens after someone taps an NFC tag on a product? I built the services that connected the tap to a brand’s customer experience and reporting dashboard. Lambda, DynamoDB and S3 served multiple brands while keeping their records separate. I also designed a way to choose which content to show next based on customer activity.
+
+I worked with leadership on priorities and led five engineers through the move from Create React App to Next.js and Turborepo. We shared components, authentication and typed APIs across apps. My project records show a 60% drop in deployment time.
+
+[Follow a tap](https://www.liamrex.io/blog/building-multi-tenant-nfc-platform) · [Shared packages](https://www.liamrex.io/blog/turbo-monorepo-architecture) · [Architecture and decisions](https://www.liamrex.io/work/helpar#evidence-title)
+
+### [Have You Met](https://www.liamrex.io/work/have-you-met)
+
+**Founding Full-Stack Engineer** · August 2023 to February 2024
+
+We called the profile browser the rolodex. I built its dual-scroll interface in React Native and Expo. Behind it, I modeled connections between people in MongoDB and built the APIs that suggested introductions and supported matching.
+
+I led the frontend, mentored one engineer on Redux and Reanimated, and integrated Twilio notifications. We prepared iOS and Android builds for live user testing and investor demos.
+
+[The social graph](https://www.liamrex.io/work/have-you-met#social-graph) · [Getting a mobile MVP ready for testing](https://www.liamrex.io/blog/building-react-native-mvp-six-months)
+
+### [Lumenaut Studio](https://www.liamrex.io/work/lumenaut)
+
+**Studio Owner & Lead Engineer** · 2018 to present
+
+Sometimes a team asks for a new website when what they need is a way to publish a product page without calling an engineer. I scope that work with the people who’ll run the site. I build storefronts, mobile apps and custom integrations for publishing, commerce and customer records.
+
+I also built a conversational website builder in Next.js and TypeScript. I queued generation jobs, limited requests and set timeouts for model calls. I built a PostgreSQL event pipeline and dashboards so I could see where a build stalled, which tools people used and how leads scored.
+
+[How I scope client work](https://www.liamrex.io/blog/running-contract-engineering-studio) · [Site builder example](https://www.liamrex.io/blog/building-ai-website-builder-openai) · [Product analytics](https://www.liamrex.io/work/lumenaut#product-analytics)
 
 ## Climate and community
 
