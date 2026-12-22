@@ -4,12 +4,14 @@ I’m a product engineer in Los Angeles. I led a team building test tools at [Ch
 
 [Portfolio](https://www.liamrex.io/) · [Hiring inquiries](https://www.liamrex.io/contact?type=hire) · [Project inquiries](https://www.liamrex.io/contact?type=studio)
 
+[Browse my code and interactive work](https://www.liamrex.io/github) · [See the full challenge gallery](https://www.liamrex.io/challenges)
+
 ## Interactive projects
 
 <a href="https://www.liamrex.io/challenges/beneath-our-feet"><img src="https://www.liamrex.io/challenges/beneath-our-feet.webp" width="48%" alt="Beneath Our Feet. Explore a map of reported treasure finds." /></a> <a href="https://www.liamrex.io/challenges/hear-the-mountain"><img src="https://www.liamrex.io/challenges/hear-the-mountain.webp" width="48%" alt="Hear the Mountain. Play two elevation profiles across the Sierra Nevada." /></a><br>
 <a href="https://reckziegelwilliam.github.io/when-earth-was-a-person/"><img src="https://www.liamrex.io/challenges/when-earth-was-a-person.webp" width="48%" alt="When Earth Was a Person. A blue globe and a red orbit mark 1988." /></a> <a href="https://wreckziegel.itch.io/the-closed-eye"><img src="https://www.liamrex.io/challenges/the-closed-eye.webp" width="49%" alt="The Closed Eye. A neighbor signals from behind the shutters." /></a>
 
-- **[Beneath Our Feet](https://www.liamrex.io/challenges/beneath-our-feet)** · A whole hoard can count as one find. Dig through 25 years of treasure reports and turn a coin over in 3D.
+- **[Beneath Our Feet](https://www.liamrex.io/challenges/beneath-our-feet)** · A whole hoard can count as one find. Dig through 25 years of treasure reports and turn a coin over in 3D. [Download the source](https://www.liamrex.io/challenges/beneath-our-feet-source.zip)
 - **[Hear the Mountain](https://www.liamrex.io/challenges/hear-the-mountain)** · I turned elevation into pitch. Which of two Sierra Nevada crossings peaks first?
 - **[When Earth Was a Person](https://reckziegelwilliam.github.io/when-earth-was-a-person/)** · Spin through a century of TIME’s annual picks. Start in 1988. [Python and Canvas source](https://github.com/reckziegelwilliam/when-earth-was-a-person)
 - **[The Closed Eye](https://wreckziegel.itch.io/the-closed-eye)** · A neighbor is signaling for help. Open the shutters one at a time in this short horror game.
@@ -36,7 +38,11 @@ Play a daily word game at [This Might Be Fun](https://www.thismightbefun.com/), 
 
 </details>
 
-## Open-source contributions
+## Merged open-source contributions
 
 - **[Supabase JS #1908](https://github.com/supabase/supabase-js/pull/1908)** · A private chat worked once, then failed when you reopened it. I fixed the client so it keeps the app’s custom token when it rejoins. [My fix shipped in 2.87.1](https://github.com/supabase/supabase-js/releases/tag/v2.87.1).
 - **[React Starter Kit #2140](https://github.com/kriasoft/react-starter-kit/pull/2140)** · I used a cookie hint to route visitors to the homepage or dashboard. The app still verifies the session.
+
+---
+
+For reuse, check each project’s terms, from the [starter’s MIT license](https://github.com/reckziegelwilliam/agent-ready-shadcn-starter/blob/main/LICENSE) to the [OESIS guide for code, hardware and data](https://github.com/lumenaut-llc/oesis-program-specs/blob/main/LICENSES.md). This page grants no additional rights to my writing, images or linked work.
