@@ -1,6 +1,6 @@
 # Hi, I’m Liam Reckziegel
 
-I’m a product engineer in Los Angeles. I led a team building test tools at [Charter Space](https://www.liamrex.io/work/charter-space). At [TOUT](https://www.liamrex.io/work/tout-technologies), I rebuilt a crashing React Native app. Three months in, 10 people were using the first stable alpha.
+I’m a product engineer in Los Angeles. I led a team building test tools at [Charter Space](https://www.liamrex.io/work/charter-space). At [TOUT](https://www.liamrex.io/work/tout-technologies), I rebuilt a crashing React Native app.
 
 [Portfolio](https://www.liamrex.io/) · [Hiring inquiries](https://www.liamrex.io/contact?type=hire) · [Project inquiries](https://www.liamrex.io/contact?type=studio)
 
